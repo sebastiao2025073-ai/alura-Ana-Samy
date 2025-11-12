@@ -1,0 +1,113 @@
+/* ===== ESTILO GERAL ===== */
+body {
+    color: #f0f0f0;
+    background: linear-gradient(180deg, #0a0a0a 0%, #1a1a1a 100%);
+    margin: 0;
+    font-family: "Chakra Petch", sans-serif;
+    margin-bottom: 100px;
+    scroll-behavior: smooth;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+    border-bottom: 2px solid #6c63ff;
+    padding: 25px;
+    font-size: 36px;
+    color: #6c63ff;
+    text-align: center;
+    letter-spacing: 2px;
+    background: rgba(255, 255, 255, 0.02);
+    box-shadow: 0 4px 10px rgba(108, 99, 255, 0.2);
+}
+
+/* ===== SEÇÃO DE CHAMADA ===== */
+.chamada {
+    background: linear-gradient(135deg, #6c63ff, #b892ff);
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.chamada-texto h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.chamada-texto p {
+    font-size: 22px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* ===== CATEGORIAS ===== */
+.categoria {
+    padding: 40px 30px;
+    margin-top: 60px;
+}
+
+.categoria h2 {
+    color: #6c63ff;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(108, 99, 255, 0.5);
+}
+
+/* ===== CARROSSEL DE VÍDEOS ===== */
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+}
+
+.categoria-videos::-webkit-scrollbar {
+    height: 10px;
+}
+
+.categoria-videos::-webkit-scrollbar-thumb {
+    background: #6c63ff;
+    border-radius: 5px;
+}
+
+.categoria-videos img {
+    height: 200px;
+    border-radius: 10px;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+    scroll-snap-align: start;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.categoria-videos img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+    border: 2px solid #00ffb3;
+    box-shadow: 0 0 20px #00ffb3;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    header {
+        font-size: 28px;
+        padding: 15px;
+    }
+
+    .chamada-texto h1 {
+        font-size: 36px;
+    }
+
+    .chamada-texto p {
+        font-size: 18px;
+    }
+
+    .categoria-videos img {
+        height: 160px;
+    }
+}
